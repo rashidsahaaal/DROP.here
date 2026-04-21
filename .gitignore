@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# Django
+*.log
+
+# Node
+node_modules/
+build/
+
+# Env files
+.env
